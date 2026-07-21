@@ -1,0 +1,12 @@
+# ── Private inventory: where tools are ACTUALLY deployed ─────────────────
+# Never commit real host / deployment data. The committed *.example.md files
+# are the templates; the real data lives in *.local.md counterparts.
+inventory/INVENTORY.local.md
+**/*.local.md
+**/*.local.yaml
+**/*.local.yml
+
+# OS / editor cruft
+.DS_Store
+*.swp
+*~
